@@ -1,6 +1,6 @@
 # Google Ads Block
 
-**This is not an officially supported Google product.**
+This is not an officially supported Google product. This project is not eligible for the [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
 
 ### What does this Block do for me?
 
@@ -22,7 +22,6 @@
 
 This Block is modeled on the schema brought in by Google [BigQuery Transfer Service for Google Ads](https://cloud.google.com/bigquery/docs/google-ads-transformation). This block does not cover every table in the Google Ads schema, it’s designed to help you begin modeling the complex structure of the BigQuery data transfer for Google Ads.
 
-
 The schema documentation for Google Ads can be found in [Google's docs](https://developers.google.com/google-ads/api/docs/start). This block was developed with [Google Ads API v14](https://developers.google.com/google-ads/api/reference/rpc/v14/overview)
 
 ### Google Ads Raw Data Structure
@@ -42,7 +41,6 @@ The schema documentation for Google Ads can be found in [Google's docs](https://
 * **lookml_dashboards** - Dashboards included with the block
 * **pdts** - Transformation tables and BQML demo
 * **bqml** - BigQuery Machine Learning Example
-
 
 ### Implementation Instructions / Required Customizations
 
